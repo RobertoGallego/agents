@@ -1,0 +1,27 @@
+# MCP logs
+logs/
+*.log
+
+# MCP configuration files
+config.json
+
+# Session state
+session-state.json
+session-state/
+
+# Environment variables
+.env
+.env.local
+
+# Node modules (if using Node-based MCP)
+node_modules/
+
+# Python cache (if using Python-based MCP)
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary files
+tmp/
+temp/
+*.tmp
